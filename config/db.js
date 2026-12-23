@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 
 const mongoose = require("mongoose");
 
@@ -14,8 +14,7 @@ const connectDB = async () => {
     }
 };
 
-module.exports = connectDB;
-=======
+module.exports = connectDB
 
 const mongoose = require("mongoose");
 
